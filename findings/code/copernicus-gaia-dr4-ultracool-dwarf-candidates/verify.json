@@ -1,0 +1,82 @@
+[
+ {
+  "gaia_dr4": 6307088967993441280,
+  "parallax_mas": 22.01,
+  "parallax_error_mas": 0.39,
+  "distance_pc": 45.4,
+  "pm_mas_yr": [
+   175.2,
+   -50.9
+  ],
+  "ruwe": 1.064,
+  "visibility_periods_used": 26,
+  "G": 19.741,
+  "M_G": 16.45,
+  "G_minus_RP": 1.6,
+  "dr3_matches": [
+   {
+    "source_id": 6307088967993441280,
+    "parallax": NaN,
+    "astrometric_params_solved": 3
+   }
+  ],
+  "2mass": {
+   "name": "14562928-1551563",
+   "epoch": 1998.26,
+   "sep_arcsec_motion_corrected": 0.1,
+   "J": 15.026,
+   "J_minus_Ks": 1.25,
+   "G_minus_J": 4.71,
+   "M_J": 11.74
+  },
+  "catwise2020": {
+   "name": "J145629.50-155157.2",
+   "sep_arcsec_at_2015.4": 0.08,
+   "W1_minus_W2": 0.22,
+   "pm_mas_yr": [
+    165.3,
+    -83.2
+   ]
+  }
+ },
+ {
+  "gaia_dr4": 2385829907449050368,
+  "parallax_mas": 21.34,
+  "parallax_error_mas": 0.92,
+  "distance_pc": 46.9,
+  "pm_mas_yr": [
+   -42.2,
+   -154.1
+  ],
+  "ruwe": 1.107,
+  "visibility_periods_used": 23,
+  "G": 20.571,
+  "M_G": 17.22,
+  "G_minus_RP": 1.65,
+  "dr3_matches": [
+   {
+    "source_id": 2385829907449050368,
+    "parallax": NaN,
+    "astrometric_params_solved": 3
+   }
+  ],
+  "2mass": {
+   "name": "23115693-2237431",
+   "epoch": 1998.5,
+   "sep_arcsec_motion_corrected": 0.06,
+   "J": 15.745,
+   "J_minus_Ks": 1.32,
+   "G_minus_J": 4.83,
+   "M_J": 12.39
+  },
+  "catwise2020": {
+   "name": "J231156.87-223745.7",
+   "sep_arcsec_at_2015.4": 0.07,
+   "W1_minus_W2": 0.21,
+   "pm_mas_yr": [
+    -16.3,
+    -189.7
+   ]
+  }
+ }
+]
